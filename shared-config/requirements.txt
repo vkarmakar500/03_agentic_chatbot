@@ -1,0 +1,21 @@
+# Core Web Framework
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+websockets==12.0
+
+# AI & Orchestration
+langchain==0.1.13
+langchain-openai==0.1.1
+langgraph==0.0.30
+
+# Supabase & Database
+supabase==2.4.1
+pydantic==2.6.4
+pydantic-settings==2.2.1
+
+# Tools / Integrations
+httpx==0.27.0
+secure-smtplib==0.1.1
+
+# Utilities
+python-dotenv==1.0.1
